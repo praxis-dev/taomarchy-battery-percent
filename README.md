@@ -15,8 +15,8 @@ With the tweak installed the number is on and stands after the icon.
 ## Install
 
 ```
-git clone https://github.com/praxis-dev/omarchy-battery-percent
-cd omarchy-battery-percent
+git clone https://github.com/praxis-dev/taomarchy-battery-percent
+cd taomarchy-battery-percent
 ./install.sh
 ```
 
